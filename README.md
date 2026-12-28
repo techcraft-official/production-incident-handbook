@@ -15,6 +15,9 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 | 03 | DB Migration & Lock Queue | Chạy `ALTER TABLE` hoặc `CREATE INDEX` làm treo toàn bộ API | [03-zero-downtime-migration-lock.md](./playbooks/03-zero-downtime-migration-lock.md) |
 | 04 | Connection Pool Exhaustion | Báo `pool exhausted`, tăng pool lên `200` càng chậm hơn | [04-connection-pool-exhaustion.md](./playbooks/04-connection-pool-exhaustion.md) |
 | 05 | Retry Storm & Poison Pill DLQ | Traffic tự nhân `4×` khi DB chớm chậm, hoặc 1 tin lỗi treo cả Kafka partition | [05-retry-storm-poison-pill-dlq.md](./playbooks/05-retry-storm-poison-pill-dlq.md) |
+| 06 | Deadlock `40P01` & Hot Row Contention | Flash sale / ví tiền nổ lỗi `deadlock detected` hoặc timeout chờ lock 1 dòng nóng | [06-deadlock-hot-row-contention.md](./playbooks/06-deadlock-hot-row-contention.md) |
+| 07 | Graceful Shutdown & Lỗi `502` trên K8s | Cứ deploy giờ cao điểm là vài khách báo lỗi `502/504` dù đơn vẫn ghi xong vào DB | [07-graceful-shutdown-502-k8s.md](./playbooks/07-graceful-shutdown-502-k8s.md) |
+| 08 | Read Replica Lag & Stale Read (`201 → 404`) | Tạo đơn `201 Created` nhưng `80ms` sau khách F5 thấy `404` hoặc mất dữ liệu vừa sửa | [08-read-replica-lag-stale-read.md](./playbooks/08-read-replica-lag-stale-read.md) |
 
 ## Biểu mẫu tổng kết sự cố
 
@@ -33,7 +36,8 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 
 ## Đọc thêm từ TechCraft
 
-- Lộ trình nền tảng: [`backend-engineering-roadmap`](../backend-engineering-roadmap/README.md)
+- Lộ trình nền tảng: [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
+- Hệ sinh thái repo anh em: [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [`engineering-cheatsheets`](https://github.com/techcraft-official/engineering-cheatsheets)
 - Bài phân tích chuyên sâu (**5 phần mở miễn phí** trên Dev Insider): [Backend Internals](https://www.patreon.com/collection/2114789?view=expanded&source=github) · [Database Internals](https://www.patreon.com/collection/2115129?view=expanded&source=github)
 - Khóa thực chiến (Udemy): [Backend Engineering](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy)
 
