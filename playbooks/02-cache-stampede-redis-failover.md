@@ -27,4 +27,6 @@
 
 ---
 
-Đọc phân tích sâu: [Backend Internals — Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Các bước trên giúp giảm tải tức thì khi cache mất tác dụng; phần chuyên sâu phân tích phối hợp singleflight, admission control, warm-up và bảo vệ DB khi Redis chập chờn.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)

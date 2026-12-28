@@ -30,4 +30,7 @@
 
 ---
 
-Đọc thêm cơ chế WAL & Replication: [`database-internals`](https://github.com/techcraft-official/database-internals) · [Database Internals — Dev Insider](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Playbook này phác thảo cách xử lý triệu chứng `201 → 404`; bản chuyên sâu giải thích cơ chế replication WAL, chọn ngưỡng read-your-writes routing và đo lường độ trễ replica.
+> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
+> - **Tài liệu liên quan trên GitHub:** [`database-internals`](https://github.com/techcraft-official/database-internals)

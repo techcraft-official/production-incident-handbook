@@ -24,4 +24,6 @@
 
 ---
 
-Đào sâu thực chiến: [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Các bước này hỗ trợ chặn khuếch đại lỗi lúc on-call; nội dung đầy đủ đi sâu retry ownership, cô lập poison pill, drain backlog DLQ an toàn và khôi phục hệ thống ổn định.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)

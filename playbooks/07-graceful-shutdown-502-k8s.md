@@ -30,4 +30,7 @@
 
 ---
 
-Tham khảo cấu hình mẫu: [`engineering-cheatsheets/kubernetes-graceful-shutdown.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/kubernetes-graceful-shutdown.md) · [Backend Internals — Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Khung trên giúp cắt nhanh lỗi `502` khi rolling deploy; phần chuyên sâu phân tích keep-alive race giữa Ingress và Pod, in-flight request draining và kiểm chứng trước khi rollout.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`engineering-cheatsheets/kubernetes-graceful-shutdown.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/kubernetes-graceful-shutdown.md)

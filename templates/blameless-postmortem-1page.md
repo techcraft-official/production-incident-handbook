@@ -42,3 +42,5 @@
 ---
 
 *Lưu ý bảo mật: Kiểm tra loại bỏ mọi API key, token, cookie, chuỗi kết nối DB và dữ liệu cá nhân (PII) trước khi lưu trữ hoặc chia sẻ.*
+
+*Mẫu thuộc bộ [Production Incident Handbook](https://github.com/techcraft-official/production-incident-handbook) của TechCraft · Đọc thêm phân tích hệ thống Production tại [TechCraft Dev Insider](https://www.patreon.com/cw/techcraft_official?source=github).*
