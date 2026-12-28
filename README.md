@@ -6,6 +6,17 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 
 ---
 
+## Quy trình chẩn đoán sự cố 6 bước
+
+```mermaid
+flowchart LR
+  A["1. Triệu chứng"] --> B["2. 3 Metric đầu tiên"]
+  B --> C["3. Cô lập nguyên nhân"]
+  C --> D["4. Giảm thiểu tức thì"]
+  D --> E["5. Sửa triệt để"]
+  E --> F["6. Blameless Post-mortem"]
+```
+
 ## Danh mục Playbook
 
 | # | Sự cố Production | Triệu chứng nhận diện nhanh | Playbook |
