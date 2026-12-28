@@ -36,6 +36,6 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Playbook này giúp đọc nhanh chu trình khóa `40P01`; bản chuyên sâu phân tích cơ chế row-level lock nội tại, rút ngắn critical section và tái thiết kế cập nhật dòng nóng.
-> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> - **Đọc chuyên sâu:** [Database Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
 > - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`database-internals`](https://github.com/techcraft-official/database-internals)
