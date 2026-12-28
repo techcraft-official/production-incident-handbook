@@ -29,5 +29,5 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Playbook này tóm tắt hướng tháo gỡ khi migration gây chờ lock; bản đầy đủ hướng dẫn thiết kế schema an toàn ngay từ đầu, kiểm soát lock_timeout và chiến lược backfill production.
-> - **Đọc chuyên sâu:** [Production Database Design (Dev Insider · trọn bộ P1–P35)](https://dub.sh/cta-insider)
-> - **Học qua lộ trình video thực chiến:** [Production Database Design (Udemy · xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+> - **Đọc chuyên sâu:** [Production Database Design (Dev Insider · trọn bộ P1–P35)](https://www.patreon.com/collection/2489303)
+> - **Học qua lộ trình video thực chiến:** [Production Database Design (Udemy · xem trước P01 & P02)](https://dub.sh/db-design-udemy) *(đang có ưu đãi)*

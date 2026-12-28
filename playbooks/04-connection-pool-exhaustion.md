@@ -28,5 +28,5 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Khung trên chỉ ra bẫy thường gặp khi tăng pool size tùy tiện; bản chuyên sâu phân tích công thức saturation, vai trò PgBouncer và cách cân bằng throughput với latency thực tế.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
