@@ -8,6 +8,8 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 
 > **API timeout dù CPU database chỉ ở mức 20–40%. Nên xem metric nào trước?**
 > [Đọc ví dụ miễn phí](./playbooks/01-api-timeout-low-db-cpu.md) · [Học tiếp với Database Optimization trên Dev Insider](https://www.patreon.com/collection/2555584)
+>
+> [Bài tập trên TechCraft Hub · Lần theo trace của một checkout chậm](https://techcraft-official.github.io/awesome-engineering/repo/opentelemetry-demo/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 ## Quy trình chẩn đoán sự cố 6 bước
 
