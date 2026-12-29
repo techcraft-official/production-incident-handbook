@@ -6,6 +6,9 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 
 ---
 
+> **API timeout dù CPU database chỉ ở mức 20–40%. Nên xem metric nào trước?**
+> [Đọc ví dụ miễn phí](./playbooks/01-api-timeout-low-db-cpu.md) · [Học tiếp với Database Optimization trên Dev Insider](https://www.patreon.com/collection/2555584)
+
 ## Quy trình chẩn đoán sự cố 6 bước
 
 ```mermaid
@@ -50,7 +53,7 @@ flowchart LR
 > *Các playbook ở đây giúp phản ứng nhanh lúc trực on-call. Để nắm tận gốc cơ chế ngăn sự cố lặp lại từ tầng thiết kế & tối ưu:*
 
 - **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789) · [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy (đang có ưu đãi):** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [`engineering-cheatsheets`](https://github.com/techcraft-official/engineering-cheatsheets)
 
 Giấy phép: [MIT](./LICENSE)
