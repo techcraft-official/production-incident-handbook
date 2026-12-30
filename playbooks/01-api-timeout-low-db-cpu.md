@@ -29,5 +29,5 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Playbook này khoanh vùng nhanh 3 metric đầu tiên lúc sự cố; bản chuyên sâu bóc tách toàn bộ đường đi của 1.988ms ẩn giữa Connection Pool, Thread Pool, Lock Wait và Tracing.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
+> - Nếu chờ lấy kết nối, đọc [P08 · Connection Pool](https://www.patreon.com/posts/155840301?collection=2114789). Nếu thời gian chạy SQL tăng, xem [Database Optimization](https://www.patreon.com/collection/2555584).
+> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
