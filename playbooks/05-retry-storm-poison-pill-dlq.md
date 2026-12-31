@@ -26,4 +26,4 @@
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Các bước này hỗ trợ chặn khuếch đại lỗi lúc on-call; nội dung đầy đủ đi sâu retry ownership, cô lập poison pill, drain backlog DLQ an toàn và khôi phục hệ thống ổn định.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
-> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

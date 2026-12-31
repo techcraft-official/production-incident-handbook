@@ -37,6 +37,7 @@ Chặn tám luồng tại cache miss. Kiểm tra lại khóa trong vùng đồng
 Gửi cùng mã đơn hai lần. Sổ cái SQLite giảm từ 200 xuống đúng 100 khi ghi khóa duy nhất và bút toán cùng giao dịch. Thử lại với số tiền khác phải bị từ chối. Cổng thanh toán ngoài cần cơ chế đối soát riêng.
 
 [Thử tình huống liên quan](https://techcraft-official.github.io/awesome-engineering/repo/system-design-101/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-failure-labs)
+[Học tiếp trên Udemy · Payment System](https://dub.sh/payment-udemy)
 
 ## deadlock · Hai luồng chờ nhau
 

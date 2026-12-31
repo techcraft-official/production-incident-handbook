@@ -37,6 +37,7 @@ Eight threads meet on a cache miss. Rechecking inside the lock reduces simulated
 Replay the same order. The SQLite ledger falls from 200 to the intended 100 when receipt and debit commit together. Reusing the key with another amount must fail. An external processor needs separate reconciliation.
 
 [Try the related exercise](https://techcraft-official.github.io/awesome-engineering/repo/system-design-101/en/?utm_source=github&utm_medium=referral&utm_campaign=production-failure-labs)
+[Payment System Design · From Checkout to Reconciliation (English)](https://dub.sh/payment-udemy-en)
 
 ## deadlock · Opposing lock order
 
