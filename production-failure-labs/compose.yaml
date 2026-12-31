@@ -1,0 +1,12 @@
+services:
+  labs:
+    image: python:3.13-slim
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    user: "65534:65534"
+    volumes:
+      - ./labs.py:/demo/labs.py:ro
+    entrypoint: ["python", "-I", "-B", "-X", "utf8", "/demo/labs.py"]
+    command: ["all"]
