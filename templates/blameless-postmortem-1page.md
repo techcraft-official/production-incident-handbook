@@ -1,5 +1,7 @@
 # Blameless Post-mortem (Mẫu 1 Trang)
 
+[English](./blameless-postmortem-1page.en.md)
+
 > **Tinh thần:** Đặt giả định con người chắc chắn có lúc sơ suất. Mục tiêu của bản tổng kết không phải tìm *"ai bấm nhầm"*, mà là gia cố rào chắn kỹ thuật để một thao tác nhầm khó gây ra hậu quả dây chuyền lần thứ hai.
 
 - **Mã sự cố:** `INC-YYYY-MMDD-01`

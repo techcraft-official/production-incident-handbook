@@ -11,7 +11,7 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 >
 > [Bài tập trên TechCraft Hub · Lần theo trace của một checkout chậm](https://techcraft-official.github.io/awesome-engineering/repo/opentelemetry-demo/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
-> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
+> [English · Trace a slow checkout](https://techcraft-official.github.io/awesome-engineering/repo/opentelemetry-demo/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 **[Production Failure Labs](production-failure-labs/README.md)** · [English](production-failure-labs/README.en.md)
 Chạy sáu sự cố, đối chiếu kết quả trước và sau khi sửa.
