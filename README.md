@@ -6,7 +6,7 @@
 
 **Example** · API timeout at 20% database CPU? Suppose a request spends 950 ms waiting for a connection and 20 ms on SQL. Separate acquisition from query time and inspect the transactions holding connections.
 
-[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook#case-pool) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook#case-pool)
+[Phân tích sự cố](https://techcraft-official.github.io/cases/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook) · [Explore the case](https://techcraft-official.github.io/cases/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook)
 
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook)
 
@@ -62,6 +62,32 @@ flowchart LR
 4. **Không dán token, password, PII** vào biên bản sự cố hay kênh chat công khai.
 
 ---
+
+## Tự kiểm chứng · Reproduce the result
+
+Retry · Khi giới hạn lượt thử lại, số lần gọi nguồn giảm từ 27 xuống 3.
+
+Retry · Origin attempts, 27 → 3.
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md)
+
+Trong thư mục `production-failure-labs` · From the lab directory
+
+```sh
+python -X utf8 labs.py retry --lang vi
+python -X utf8 labs.py retry --lang en
+```
+
+Kết quả mô phỏng · Simulated results, not production benchmarks.
+
+| Lab | Chỉ số · Metric | Trước → Sau · Before → After |
+|---|---|---|
+| pool | Kết nối rảnh · Free connections | 0 → 1 |
+| stampede | Lượt đọc nguồn · Origin reads | 8 → 1 |
+| payment | Đơn vị bị trừ · Debited units | 200 → 100 |
+| deadlock | Cạnh chờ vòng · Circular wait edges | 2 → 0 |
+| retry | Lượt gọi nguồn · Origin calls | 27 → 3 |
+| replica | Phiên bản đọc · Observed version | 1 → 2 |
 
 ## Học tiếp · Further study
 
