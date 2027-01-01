@@ -13,7 +13,7 @@ Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Bl
 ---
 
 > **API timeout dù CPU database chỉ ở mức 20–40%. Nên xem metric nào trước?**
-> [Đọc ví dụ miễn phí](./playbooks/01-api-timeout-low-db-cpu.md) · [Đọc P08 · Xử lý hàng nghìn kết nối trên Dev Insider](https://www.patreon.com/posts/155840301?collection=2114789)
+> [Đọc ví dụ miễn phí](./playbooks/01-api-timeout-low-db-cpu.md)
 >
 > [Bài tập trên TechCraft Hub · Lần theo trace của một checkout chậm](https://techcraft-official.github.io/awesome-engineering/repo/opentelemetry-demo/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
@@ -61,12 +61,25 @@ flowchart LR
 
 ---
 
-## Đọc thêm từ TechCraft
+## Học tiếp · Further study
 
-> *Các playbook ở đây giúp phản ứng nhanh lúc trực on-call. Để nắm tận gốc cơ chế ngăn sự cố lặp lại từ tầng thiết kế & tối ưu:*
+Phân biệt thời gian chờ trong ứng dụng với thời gian xử lý ở database. *Separate time spent waiting in the app from execution time in the database.*
 
-- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Database Optimization](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- [Dev Insider · Backend Internals (VI)](https://www.patreon.com/collection/2114789)
+- [Udemy · Backend Engineering (VI)](https://dub.sh/backend-udemy)
+
+<details>
+<summary>Khám phá tài liệu khác · More resources</summary>
+
+- [Dev Insider · Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789)
+- [Dev Insider · Database Internals](https://www.patreon.com/collection/2115129)
+- [Dev Insider · Database Optimization](https://www.patreon.com/collection/2555584)
+- [Udemy · Database Internals](https://dub.sh/database-udemy)
+- [Udemy · Production Database Design](https://dub.sh/db-design-udemy)
+- [Udemy · Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+
+</details>
+
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns) · [`engineering-cheatsheets`](https://github.com/techcraft-official/engineering-cheatsheets)
 
 Giấy phép: [MIT](./LICENSE)
