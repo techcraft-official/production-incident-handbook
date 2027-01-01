@@ -2,11 +2,13 @@
 
 > Cẩm nang thực chiến chẩn đoán nhanh các sự cố Backend & Database phổ biến trên Production — đi theo luồng **Triệu chứng → 3 Metric đầu tiên → Nguyên nhân gốc → Giảm thiểu tức thì → Sửa triệt để → Phòng ngừa**.
 
-**Ví dụ thực tế** · Mỗi giây có 90 tác vụ mới, 4 worker xử lý tổng cộng 80 tác vụ. Sau một phút, hàng đợi tăng thêm 600 tác vụ. Kiểm tra tốc độ nhận, tốc độ xử lý và tuổi tác vụ cũ nhất.
+**Ví dụ thực tế** · API timeout dù CPU database chỉ 20%? Giả sử một request mất 950 ms chờ kết nối và 20 ms chạy SQL. Tách thời gian chờ pool khỏi thời gian truy vấn rồi kiểm tra các giao dịch đang giữ kết nối.
 
-**Example** · With 90 jobs arriving per second and four workers processing 80 in total per second, the backlog grows by 600 in one minute. Check arrival rate, completion rate and oldest job age.
+**Example** · API timeout at 20% database CPU? Suppose a request spends 950 ms waiting for a connection and 20 ms on SQL. Separate acquisition from query time and inspect the transactions holding connections.
 
-[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/queue/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook) · [Try the simulation](https://techcraft-official.github.io/playgrounds/queue/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook)
+[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook#case-pool) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook#case-pool)
+
+[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook)
 
 Thiết kế bởi **TechCraft** theo tinh thần `Production > Theory` và **Blameless Post-mortem** (gia cố hệ thống thay vì đổ lỗi cá nhân).
 
