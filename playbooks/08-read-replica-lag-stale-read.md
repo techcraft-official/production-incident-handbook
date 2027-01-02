@@ -30,6 +30,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Đọc lại sau khi ghi](https://techcraft-official.github.io/playgrounds/replica-lag/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_08) · **EN** [Test read-after-write lag](https://techcraft-official.github.io/playgrounds/replica-lag/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_08)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Playbook này phác thảo cách xử lý triệu chứng `201 → 404`; bản chuyên sâu giải thích cơ chế replication WAL, chọn ngưỡng read-your-writes routing và đo lường độ trễ replica.
 > - **Đọc chuyên sâu:** [Database Internals (Dev Insider)](https://www.patreon.com/collection/2115129)
 > - **Xem giáo trình và học phí:** [Database Internals (Udemy)](https://dub.sh/database-udemy)

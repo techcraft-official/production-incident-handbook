@@ -30,6 +30,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Bớt một máy khi đang có tải](https://techcraft-official.github.io/playgrounds/load-balancer/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_07) · **EN** [Remove a server under load](https://techcraft-official.github.io/playgrounds/load-balancer/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_07)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Khung trên giúp cắt nhanh lỗi `502` khi rolling deploy; phần chuyên sâu phân tích keep-alive race giữa Ingress và Pod, in-flight request draining và kiểm chứng trước khi rollout.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

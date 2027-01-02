@@ -24,6 +24,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Chia ngân sách timeout](https://techcraft-official.github.io/playgrounds/retry/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_05) · **EN** [Budget a retry](https://techcraft-official.github.io/playgrounds/retry/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_05)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Các bước này hỗ trợ chặn khuếch đại lỗi lúc on-call; nội dung đầy đủ đi sâu retry ownership, cô lập poison pill, drain backlog DLQ an toàn và khôi phục hệ thống ổn định.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

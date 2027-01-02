@@ -27,6 +27,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Tìm số kết nối cần dùng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_04) · **EN** [Size a connection pool](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_04)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Khung trên chỉ ra bẫy thường gặp khi tăng pool size tùy tiện; bản chuyên sâu phân tích công thức saturation, vai trò PgBouncer và cách cân bằng throughput với latency thực tế.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

@@ -14,6 +14,8 @@ B đang đợi khóa `ACCESS EXCLUSIVE`. Yêu cầu của C xung đột với y�
 
 Dùng [pg_blocking_pids](https://www.postgresql.org/docs/current/functions-info.html#FUNCTIONS-INFO-SESSION) để lần theo từng bước từ C đến B rồi từ B đến A. Kiểm tra phiên, ứng dụng và giao dịch liên quan trước khi quyết định can thiệp.
 
+[Chế độ khóa / PostgreSQL lock modes](https://www.postgresql.org/docs/current/explicit-locking.html)
+
 ## 1. Triệu chứng
 - Ngay sau khi chạy migration (`ALTER TABLE`, `CREATE INDEX`), hàng loạt câu `SELECT`/`INSERT`/`UPDATE` bình thường bỗng đứng hình hàng chục giây.
 - CPU DB có thể không cao, nhưng số kết nối đang chờ (`waiting` / `Lock`) tăng vọt chạm trần pool.
@@ -42,6 +44,39 @@ Dùng [pg_blocking_pids](https://www.postgresql.org/docs/current/functions-info.
 
 ---
 
+<details>
+<summary>Thử trên máy · Theo dõi hàng chờ A, B, C / Run locally · Trace the A, B, C wait queue</summary>
+
+Python 3.13.3 · 2027-01-02 · Dữ liệu giả lập / Synthetic data
+
+```python
+# Simplified model: one table, two lock modes, three sessions
+def blockers(queue):
+    return {pid: [p for p, mode in queue[:i]
+                  if mode == "exclusive" or want == "exclusive"]
+            for i, (pid, want) in enumerate(queue)}
+q = [("A", "read"), ("B", "exclusive"), ("C", "read")]
+before = blockers(q)
+after = blockers([q[0], q[2]])
+assert before["C"] == ["B"] and before["B"] == ["A"]
+assert after["C"] == []
+print(before, after)
+```
+
+Kết quả / Output
+
+```text
+{'A': [], 'B': ['A'], 'C': ['B']} {'A': [], 'C': []}
+```
+
+C chờ B, B chờ A. Nếu B rời hàng đợi, C đọc được dù A vẫn mở. Chỉ xét ACCESS SHARE và ACCESS EXCLUSIVE trên một bảng. Đây là mô hình Python, chưa chạy PostgreSQL thật. Phiên khác có thể thay đổi kết quả.
+
+C waits for B, B waits for A. C can read once B leaves. This Python model covers only ACCESS SHARE and ACCESS EXCLUSIVE on one table. It has not been run on PostgreSQL. Other sessions can change the outcome.
+
+</details>
+
+> **Thử trên TechCraft Hub** · [Tìm phiên đang chặn lệnh đọc](https://techcraft-official.github.io/playgrounds/migration/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_03) · **EN** [Trace a blocked read](https://techcraft-official.github.io/playgrounds/migration/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=incident_03)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Playbook này tóm tắt hướng tháo gỡ khi migration gây chờ lock; bản đầy đủ hướng dẫn thiết kế schema an toàn ngay từ đầu, kiểm soát lock_timeout và chiến lược backfill production.
 > - **Đọc chuyên sâu:** [Production Database Design (Dev Insider · trọn bộ P1–P35)](https://www.patreon.com/collection/2489303)
 > - **Xem giáo trình và học phí:** [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)

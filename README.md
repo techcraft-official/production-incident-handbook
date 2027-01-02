@@ -4,9 +4,9 @@
 
 **Ví dụ thực tế** · API timeout dù CPU database chỉ 20%? Giả sử một request mất 950 ms chờ kết nối và 20 ms chạy SQL. Tách thời gian chờ pool khỏi thời gian truy vấn rồi kiểm tra các giao dịch đang giữ kết nối.
 
-**Example** · API timeout at 20% database CPU? Suppose a request spends 950 ms waiting for a connection and 20 ms on SQL. Separate acquisition from query time and inspect the transactions holding connections.
-
 [Phân tích sự cố](https://techcraft-official.github.io/cases/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook) · [Explore the case](https://techcraft-official.github.io/cases/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=production-incident-handbook)
+
+**Example** · API timeout at 20% database CPU? Suppose a request spends 950 ms waiting for a connection and 20 ms on SQL. Separate acquisition from query time and inspect the transactions holding connections.
 
 [Thử mô phỏng](https://techcraft-official.github.io/playgrounds/connection-pool/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook) · [Try the simulation](https://techcraft-official.github.io/playgrounds/connection-pool/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=production-incident-handbook)
 
